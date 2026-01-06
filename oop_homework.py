@@ -133,4 +133,3 @@ print(reviewer1)
 print()
 print('Средняя оценка студентов по Python:', average_student_grade([student1, student2], 'Python'))
 print('Средняя оценка лекторов по Python:', average_lecturer_grade([lecturer1, lecturer2], 'Python'))
-
